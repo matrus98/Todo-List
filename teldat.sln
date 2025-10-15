@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "teldat", "teldat\teldat.csproj", "{A50C81B7-3B1C-4895-8172-317899BA6CFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{F49D4EED-695B-46C9-B66E-FBB2466FC59C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL", "BL\BL.csproj", "{E6AC1DC5-BD38-4C7F-86A3-E32587790C27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A50C81B7-3B1C-4895-8172-317899BA6CFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A50C81B7-3B1C-4895-8172-317899BA6CFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A50C81B7-3B1C-4895-8172-317899BA6CFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A50C81B7-3B1C-4895-8172-317899BA6CFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F49D4EED-695B-46C9-B66E-FBB2466FC59C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F49D4EED-695B-46C9-B66E-FBB2466FC59C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F49D4EED-695B-46C9-B66E-FBB2466FC59C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F49D4EED-695B-46C9-B66E-FBB2466FC59C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6AC1DC5-BD38-4C7F-86A3-E32587790C27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6AC1DC5-BD38-4C7F-86A3-E32587790C27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6AC1DC5-BD38-4C7F-86A3-E32587790C27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6AC1DC5-BD38-4C7F-86A3-E32587790C27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F019FED9-5316-474C-90A0-42813B3CF9C0}
+	EndGlobalSection
+EndGlobal
